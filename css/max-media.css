@@ -1,0 +1,310 @@
+@media (max-width: 1200px) {
+  nav {
+    margin: 0 20px;
+  }
+  .hero-curved-banner {
+    height: 380px;
+  }
+  .hero-details span {
+    margin-left: 40px;
+    font-size: 26px;
+  }
+  .hero-details .coffee {
+    margin: 0 0 20px 40px;
+    font-size: 70px;
+  }
+  .hero-details a {
+    margin-left: 40px;
+  }
+}
+
+@media (max-width: 992px) {
+  nav {
+    margin: 0 20px;
+  }
+
+  /* .mobile-menu {
+    display: block;
+  } */
+
+  /* 3. Checkbox checked होने पर .nav-links को दिखाना */
+  .hero-curved-banner {
+    height: 340px;
+  }
+  .hero-details span {
+    margin-left: 30px;
+    font-size: 22px;
+  }
+  .hero-details .coffee {
+    margin: 0 0 15px 30px;
+    font-size: 55px;
+  }
+  .hero-details a {
+    margin-left: 30px;
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+
+  .categories-grid {
+    gap: 20px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+    margin-bottom: 40px;
+  }
+
+  .social-links {
+    flex-direction: row;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  /* .mobile-menu {
+    display: block;
+  } */
+
+  /* 3. Checkbox checked होने पर .nav-links को दिखाना */
+  nav {
+    margin: 0 10px;
+  }
+  .mobile-menu-toggle {
+    display: block;
+  }
+  .nav-links li,
+  .nav-links .search-btn {
+    display: none;
+  }
+
+  .hero-curved-banner {
+    height: 280px;
+  }
+  .hero-details span {
+    margin-left: 20px;
+    font-size: 18px;
+  }
+  .hero-details .coffee {
+    margin: 0 0 12px 20px;
+    font-size: 42px;
+    letter-spacing: 2px;
+  }
+  .hero-details a {
+    margin-left: 20px;
+    padding: 7px 12px;
+    font-size: 12px;
+  }
+
+  .categories {
+    padding: 30px 15px 50px;
+  }
+
+  .categories-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .coffee-sections-wrapper {
+    padding: 30px 15px 50px;
+  }
+
+  .section-title {
+    font-size: 20px;
+  }
+
+  .section-subtitle {
+    font-size: 12px;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .blog-img {
+    height: 180px;
+  }
+
+  .site-footer {
+    padding: 30px 15px 25px;
+  }
+
+  .footer-divider {
+    margin-bottom: 30px;
+  }
+
+  .footer-heading {
+    font-size: 17px;
+    margin-bottom: 15px;
+  }
+
+  .footer-links {
+    gap: 10px;
+  }
+
+  .footer-links li a {
+    font-size: 13px;
+  }
+
+  .social-links {
+    flex-direction: row;
+    gap: 20px;
+  }
+
+  .legal-links {
+    gap: 12px 20px;
+  }
+
+  .legal-links li a {
+    font-size: 11.5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-curved-banner {
+    height: 100px;
+  }
+  .hero-details {
+    text-align: left;
+  }
+  .hero-details span {
+    margin-left: 15px;
+    font-size: 14px;
+    letter-spacing: 1px;
+  }
+  .hero-details .coffee {
+    margin: 0 0 10px 15px;
+    font-size: 28px;
+    letter-spacing: 1.5px;
+  }
+  .hero-details a {
+    margin-left: 15px;
+    padding: 6px 10px;
+    font-size: 11px;
+  }
+
+  .categories {
+    padding: 25px 12px 40px;
+  }
+
+  .coffee-sections-wrapper {
+    padding: 25px 12px 40px;
+  }
+
+  .shop-section {
+    margin-bottom: 40px;
+  }
+
+  .section-header {
+    margin-bottom: 25px;
+  }
+
+  .section-title {
+    font-size: 18px;
+    letter-spacing: 1px;
+  }
+
+  .section-subtitle {
+    font-size: 11px;
+    line-height: 1.4;
+    padding: 0 10px;
+  }
+
+  /* Shake Card Adjustments */
+  .shake-card {
+    border-radius: 18px;
+    padding: 14px 16px 16px;
+  }
+
+  .likes-badge {
+    padding: 3px 8px;
+    font-size: 10px;
+  }
+
+  .shake-img-wrapper {
+    height: 110px;
+    margin: 5px 0 10px;
+  }
+
+  .shake-img {
+    max-height: 100px;
+  }
+
+  .card-item-title {
+    font-size: 15px;
+    margin-bottom: 15px;
+  }
+
+  .price {
+    font-size: 14px;
+  }
+
+  .buy-btn {
+    font-size: 10px;
+    padding: 6px 12px;
+  }
+
+  /* Blog Card Adjustments */
+  .blog-card {
+    border-radius: 18px;
+  }
+
+  .blog-img-wrapper {
+    padding: 10px 10px 0;
+  }
+
+  .blog-img {
+    height: 150px;
+    border-radius: 14px;
+  }
+
+  .blog-content {
+    padding: 12px 14px 14px;
+  }
+
+  .blog-title {
+    font-size: 15px;
+    margin-bottom: 6px;
+  }
+
+  .blog-desc {
+    font-size: 11px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+  }
+
+  .read-more-btn {
+    font-size: 9.5px;
+    padding: 4px 10px;
+  }
+
+  .site-footer {
+    padding: 25px 12px 20px;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-bottom: 35px;
+  }
+  .footer-links {
+    align-items: center;
+  }
+  .footer-bottom {
+    padding: 12px 15px;
+  }
+
+  .legal-links {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .legal-links li a {
+    font-size: 11px;
+  }
+}
