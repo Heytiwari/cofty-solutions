@@ -113,9 +113,11 @@ https://github.com/user-attachments/assets/b69cec9a-4203-4ea0-b6a9-35916ccea46d 
 
 ## 🎬 Demo Video
 
+[▶️ Watch AstroWind Project Demo](https://drive.google.com/file/d/11T1W04WqZkGULUIh9kReKGQa-hhTvBv3/view?usp=sharing)
+
 > **GitHub README note:** GitHub Markdown does not support embedding a video player in a README in the same way as HTML pages. You can link to a video file, or upload the video to a supported hosting platform and link to it. You can also use a thumbnail image that links to the hosted video:
 
-[![▶️ Watch the AstroWind Demo](./output/Freshly%20Roasted%20Coffee%20Banner.png)](https://github.com/user-attachments/assets/b69cec9a-4203-4ea0-b6a9-35916ccea46d)
+[![▶️ Watch the AstroWind Demo](./output/Freshly%20Roasted%20Coffee%20Banner.png)](https://drive.google.com/file/d/11T1W04WqZkGULUIh9kReKGQa-hhTvBv3/view?usp=sharing)
 
 ---
 
