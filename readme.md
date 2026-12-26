@@ -49,7 +49,7 @@ cofty-solutions/
 
 ### 1. Clone or Download the Repository
 ```bash
-git clone https://github.com/Heytiwari/cofty-solutions
+git clone https://github.com/Heytiwari/cofty-solutions.git
 ```
 
 ### 2. Run the Project
